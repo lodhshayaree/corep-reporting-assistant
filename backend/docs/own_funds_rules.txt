@@ -1,0 +1,7 @@
+CET1 capital includes common shares and retained earnings.
+
+AT1 capital includes additional tier 1 instruments.
+
+Tier 2 capital includes subordinated debt.
+
+Total Own Funds = CET1 + AT1 + Tier 2.
